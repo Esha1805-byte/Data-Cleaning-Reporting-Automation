@@ -1,0 +1,8 @@
+| Order_ID | Customer | Product  | Sales | Date       |
+| -------- | -------- | -------- | ----- | ---------- |
+| 101      | Amit     | Laptop   | 50000 | 01-05-2026 |
+| 102      | Priya    | Mouse    | 800   | 02-05-2026 |
+| 103      | Rahul    | Keyboard | 1200  | 03-05-2026 |
+| 103      | Rahul    | Keyboard | 1200  | 03-05-2026 |
+| 104      | Sneha    | Monitor  |       | 04-05-2026 |
+| 105      | Arjun    | Laptop   | 52000 | 05-05-2026 |
